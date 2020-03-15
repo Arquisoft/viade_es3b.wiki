@@ -1,0 +1,5 @@
+-First meeting wiki.
+-Sections 03, 09 and 12 of the documentation.
+-Initial structure and architecture of the application.
+-Helping to load routes in the map.
+-Change of the welcome page.
