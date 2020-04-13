@@ -1,0 +1,1 @@
+Navbar, footer. Friends page interface and logic.
