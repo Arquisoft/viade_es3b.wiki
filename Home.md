@@ -8,3 +8,5 @@ Welcome to the viade_es3b wiki!
 * [Acta 7](https://github.com/Arquisoft/viade_es3b/wiki/16-03-2020-9:00)
 * [Acta 8](https://github.com/Arquisoft/viade_es3b/wiki/23-03-2020-9:00)
 * [Acta 9](https://github.com/Arquisoft/viade_es3b/wiki/30-03-2020-9:00)
+* [Acta 10](https://github.com/Arquisoft/viade_es3b/wiki/13 04 2020 9:00)
+
