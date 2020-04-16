@@ -4,3 +4,4 @@
 * Login interface.
 * Profile interface.
 * Update interface.
+* Logo of the app and some designs.
