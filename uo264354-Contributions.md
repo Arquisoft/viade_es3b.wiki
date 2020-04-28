@@ -3,6 +3,9 @@
 * Map section
 * Json file parser
 * Download json files from pods
-* File upload form
+* Upload form
 * Comments
 * Upload routes to pods
+* Sharing routes
+* Make new routes
+* Edit routes
