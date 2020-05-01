@@ -2,3 +2,4 @@
 * First version of uploader
 * Travis deployment fix
 * Bug fixing
+* Internationalitation
